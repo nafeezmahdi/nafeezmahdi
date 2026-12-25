@@ -12,15 +12,14 @@
 [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](https://github.com/Nafeez-Mahdi/E-Commerce-with-cart) 
 [![React Badge](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/Nafeez-Mahdi/cholochitro-NETFLIX-clone)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![MySQL Badge](https://img.shields.io/badge/MySQL-white?style=for-the-badge&logo=MySQL&logoColor=F05032)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-[![Vite Badge](https://img.shields.io/badge/vite-A14AED?style=for-the-badge&logo=vite&logoColor=white)](https://github.com/Nafeez-Mahdi/JEST-testing-setup-with-vite-reactTS)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-[![Redux Badge](https://img.shields.io/badge/Redux-7447B2?style=for-the-badge&logo=Redux&logoColor=white)](https://github.com/Nafeez-Mahdi/cholochitro-NETFLIX-clone)
-![](https://i.imgur.com/waxVImv.png)  
+![](https://i.imgur.com/waxVImv.png)
+
+  
 
 
 ```jsx
@@ -47,11 +46,19 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 ```
 
 # :gift: Extra
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+[![PHP Badge](https://img.shields.io/badge/PHP-1877F2?style=for-the-badge&logo=PHP&logoColor=white)](https://github.com/NafeezMahdi/laravel8-fully-dynamic-ecommerce) 
+[![Laravel Badge](https://img.shields.io/badge/Laravel-F05032?style=for-the-badge&logo=Laravel&logoColor=white)](https://github.com/NafeezMahdi/laravel8-fully-dynamic-ecommerce)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+[![Redux Badge](https://img.shields.io/badge/Redux-7447B2?style=for-the-badge&logo=Redux&logoColor=white)](https://github.com/Nafeez-Mahdi/cholochitro-NETFLIX-clone)
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![MySQL Badge](https://img.shields.io/badge/MySQL-white?style=for-the-badge&logo=MySQL&logoColor=F05032)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+[![Vite Badge](https://img.shields.io/badge/vite-A14AED?style=for-the-badge&logo=vite&logoColor=white)](https://github.com/Nafeez-Mahdi/JEST-testing-setup-with-vite-reactTS)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![CodeBlocks](https://img.shields.io/badge/CodeBlocks-000000?style=for-the-badge&logo=codeblocks&logoColor=white)
 
@@ -79,7 +86,7 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 
     -   **Full-Stack** : MongoDB, Express.js, React.js, Node.js, Leaflet, JWT, Mongoose, Multer.
 
--   **[Live demo](YOUR_LIVE_DEMO_LINK)** 
+-   **[Live demo](https://github.com/nafeezmahdi/food-guide-backend)** 
 ---
 
 ### 💻 SaasTech Website
@@ -102,7 +109,7 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 
     -   **Full-Stack** : MongoDB, Express.js, React.js, Node.js.
 
--   **[Live demo](YOUR_LIVE_DEMO_LINK)** - **[GitHub Repository](YOUR_GITHUB_REPO_LINK)**
+-   **[Live demo](https://mern-with-project-focused-course-react.onrender.com/)** 
 
 ---
 
