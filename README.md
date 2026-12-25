@@ -34,8 +34,7 @@ type Props = {
 const Greeting = ({ fullName }: Props) => {
   return (
     <p>
-      Hello everyone, I am {fullName}, Frontend Web Developer from Dhaka,
-      Bangladesh.
+      Hello everyone, I am {fullName}, Jr. Software Engineer from Dhaka, Bangladesh.
     </p>
   )
 }
@@ -72,16 +71,38 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 
 -   **[Client side]() - [Server side]() - [live demo]()**
 -->
+### 🍔 FoodGuide (Full-Stack MERN Web Application)
 
-### 🏀 Hoops Website
+-   **Description** : A full-stack restaurant discovery platform featuring real-time filtering by keyword, cuisine, and price range alongside interactive Leaflet maps. Includes JWT authentication with role-based access control (User and Owner), self-service restaurant/menu management, favorites, one-review-per-user ratings, Mongoose transactions for data integrity, OpenStreetMap Nominatim geocoding, and validated Multer image uploads.
 
--   **Description** : A modern and responsive basketball-themed web app providing smooth performance and mobile-friendly experience.
-  
 -   **Technologies used** :
 
-    -   **Frontend** : React.js, Tailwind CSS.
+    -   **Full-Stack** : MongoDB, Express.js, React.js, Node.js, Leaflet, JWT, Mongoose, Multer.
 
--   **[Live demo](https://hoops-react.vercel.app/)**
+-   **[Live demo](YOUR_LIVE_DEMO_LINK)** 
+---
+
+### 💻 SaasTech Website
+
+-   **Description** : High-performance SaaS company landing page featuring animated UI using Framer Motion.
+
+-   **Technologies used** :
+
+    -   **Frontend** : Next.js, Tailwind CSS, Framer Motion.
+
+-   **[Live demo](https://saastech-noww.vercel.app/)**
+
+---
+
+### 📍 YourPlaces (Full-Stack MERN Web Application)
+
+-   **Description** : A comprehensive full-stack web application applying advanced patterns in React and Node.js with dynamic frontend interfaces, state management, and responsive design.
+
+-   **Technologies used** :
+
+    -   **Full-Stack** : MongoDB, Express.js, React.js, Node.js.
+
+-   **[Live demo](YOUR_LIVE_DEMO_LINK)** - **[GitHub Repository](YOUR_GITHUB_REPO_LINK)**
 
 ---
 
@@ -97,15 +118,16 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
 
 ---
 
-### 💻 SaasTech Website
 
--   **Description** : High-performance SaaS company landing page featuring animated UI using Framer Motion.
+### 🏀 Hoops Website
 
+-   **Description** : A modern and responsive basketball-themed web app providing smooth performance and mobile-friendly experience.
+  
 -   **Technologies used** :
 
-    -   **Frontend** : Next.js, Tailwind CSS, Framer Motion.
+    -   **Frontend** : React.js, Tailwind CSS.
 
--   **[Live demo](https://saastech-noww.vercel.app/)**
+-   **[Live demo](https://hoops-react.vercel.app/)**
 
 ---
 
